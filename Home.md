@@ -9,4 +9,5 @@ The API might remind you of Excel but it is not another clone.
 - ADD CHANGES
 - ADD DIFF
 - ADD SELECT
+- ADD COMPILE / PARSER
 
